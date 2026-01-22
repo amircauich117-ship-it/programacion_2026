@@ -1,0 +1,7 @@
+Nombre_del_alumnos:Amir_Alexander_Cauich_Cauich
+
+Matricula:A25216546
+
+Correo_electonico:amircauich117@gmail.com
+
+Numero_Teleonico:9992155164
